@@ -1,4 +1,4 @@
-namn=[]
+namn = []
 pris = []
 while True:
     inmatning = input('Namn och pris på ett kontantkort?:')
@@ -10,4 +10,4 @@ while True:
     pris.append(värden[2])
 billigast = min(pris)
 plats = pris.index(billigast)
-print(f'Villigast är {namn[plats]} med priset {billigast}')
+print(f'Billigast är {namn[plats]} med priset {billigast}')
