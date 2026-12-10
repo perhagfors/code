@@ -6,7 +6,7 @@ while True:
     if len(lösenord)>=8:
         for e in lösenord:
             if e.isdigit():
-                sant = 1
-    if sant == 1:
+                sant = True
+    if sant:
         break
 print(f' Lösenordet är godkänt.')
